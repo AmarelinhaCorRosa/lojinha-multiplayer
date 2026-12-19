@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Servidorzinho multiplayer simples da Lojinha da Tize: nick e bonequinho andando, sem conta e sem recompensas.","engines":{"node":">=18"},"main":"server.js","name":"lojinha-da-tize-multiplayer","scripts":{"start":"node server.js"},"version":"1.0.0"}
