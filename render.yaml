@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: lojinha-da-tize-multiplayer
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
